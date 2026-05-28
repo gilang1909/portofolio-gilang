@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Profil Saya</title>
+  <style>
+    body {
+      font-family: Arial;
+      text-align: center;
+      background-color: #0f172a;
+      color: white;
+    }
+
+    .card {
+      margin-top: 100px;
+    }
+
+    button {
+      padding: 10px 20px;
+      background-color: #38bdf8;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="card">
+    <h1>Halo, Saya Gilang</h1>
+    <p>Saya calon Mantu mama kamu</p>
+
+    <button onclick="klikSaya()">Klik Saya</button>
+
+    <p id="output"></p>
+  </div>
+
+  <script>
+    function klikSaya() {
+      document.getElementById("output").innerHTML = "Semangat belajar coding!";
+    }
+  </script>
+
+</body>
+</html> 
